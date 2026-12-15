@@ -115,7 +115,7 @@ struct URLDocument: FileDocument {
         try configuration.file.regularFileContents?.write(to: temp)
         url = temp
     }
-    func fileWrapper(configuration: WriteConfiguration) throws {
+    func fileWrapper(configuration: WriteConfiguration) throws -> FileWrapper {
         FileWrapper(regularFileWithContents: try Data(contentsOf: url))
     }
 }
