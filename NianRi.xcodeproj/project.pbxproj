@@ -1,0 +1,42 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {};
+	objectVersion = 56;
+	objects = {
+		9C0894ED016B4D398039B830 /* Project object */ = {isa = PBXProject; attributes = {BuildIndependentTargetsInParallel = 1; LastUpgradeCheck = 1600;}; buildConfigurationList = A063638B0E684C4B8B26B914; compatibilityVersion = "Xcode 14.0"; developmentRegion = zh_CN; hasScannedForEncodings = 0; knownRegions = (en, Base, zh_CN,); mainGroup = D6C35F1A31A34DA9B6DFE07B; productRefGroup = 7CD75BE623334F00840CC4AE; projectDirPath = ""; projectRoot = ""; targets = (1D7D804F46044EA7BE1FE7CB,); };
+		D6C35F1A31A34DA9B6DFE07B = {isa = PBXGroup; children = (E2B07785C05347609C00CC81, 84269C97FD7C4FC6B7162481, C3FB990A1FC24A28B56E54F8, A6F4E935713B41C098D0C8A8, CAF8BEDB908948A38D4A28B0, FEF0BE75EBCF4A9CB6AE4FF9, BF3FD5FCAE244DB98444B2BA, C796C772C8064A6996CF795B, 06C7A6D1788A4A238B95B381, EE8AE10DACD7456B89A557E9, 7CD75BE623334F00840CC4AE); sourceTree = "<group>"; };
+		E2B07785C05347609C00CC81 /* NianRiApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "NianRi/NianRiApp.swift"; sourceTree = "<group>"; };
+		84269C97FD7C4FC6B7162481 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "NianRi/Models.swift"; sourceTree = "<group>"; };
+		C3FB990A1FC24A28B56E54F8 /* NianRiStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "NianRi/NianRiStore.swift"; sourceTree = "<group>"; };
+		A6F4E935713B41C098D0C8A8 /* DesignSystem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "NianRi/DesignSystem.swift"; sourceTree = "<group>"; };
+		CAF8BEDB908948A38D4A28B0 /* RootTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "NianRi/RootTabView.swift"; sourceTree = "<group>"; };
+		FEF0BE75EBCF4A9CB6AE4FF9 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "NianRi/HomeView.swift"; sourceTree = "<group>"; };
+		BF3FD5FCAE244DB98444B2BA /* AnniversaryViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "NianRi/AnniversaryViews.swift"; sourceTree = "<group>"; };
+		C796C772C8064A6996CF795B /* DiaryViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "NianRi/DiaryViews.swift"; sourceTree = "<group>"; };
+		06C7A6D1788A4A238B95B381 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "NianRi/SettingsView.swift"; sourceTree = "<group>"; };
+		EE8AE10DACD7456B89A557E9 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = NianRi/Info.plist; sourceTree = "<group>"; };
+		7CD75BE623334F00840CC4AE = {isa = PBXGroup; children = (54A1D423285B480FB989C58C,); name = Products; sourceTree = "<group>"; };
+		54A1D423285B480FB989C58C /* NianRi.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = NianRi.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		1D7D804F46044EA7BE1FE7CB /* NianRi */ = {isa = PBXNativeTarget; buildConfigurationList = E4549BEE965D42A7AEAE2CC4; buildPhases = (7422F050A7E443009BE2EC0E, CBB3ECD291DF463283979078, D8CD964AD68343A7AB7E9B3F); buildRules = (); dependencies = (); name = NianRi; productName = NianRi; productReference = 54A1D423285B480FB989C58C; productType = "com.apple.product-type.application"; };
+		7422F050A7E443009BE2EC0E = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (F201B62B279342E398FD4B22, 818E33F3E9D94B69B788A68E, 359CC9939F344035846A2CB3, 630BF5251A0E4BD5B0B262F1, 82F63BE691A642AC8EBD7547, E22D365A9BE54D1184BD5765, 0F5CF497E01B40AABA01DD5F, F3949BEF3F03422B8AD9E42A, A6EB53C925D6411B83CD7FE8,); runOnlyForDeploymentPostprocessing = 0; };
+		F201B62B279342E398FD4B22 /* NianRiApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = E2B07785C05347609C00CC81; };
+		818E33F3E9D94B69B788A68E /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84269C97FD7C4FC6B7162481; };
+		359CC9939F344035846A2CB3 /* NianRiStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = C3FB990A1FC24A28B56E54F8; };
+		630BF5251A0E4BD5B0B262F1 /* DesignSystem.swift in Sources */ = {isa = PBXBuildFile; fileRef = A6F4E935713B41C098D0C8A8; };
+		82F63BE691A642AC8EBD7547 /* RootTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CAF8BEDB908948A38D4A28B0; };
+		E22D365A9BE54D1184BD5765 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FEF0BE75EBCF4A9CB6AE4FF9; };
+		0F5CF497E01B40AABA01DD5F /* AnniversaryViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF3FD5FCAE244DB98444B2BA; };
+		F3949BEF3F03422B8AD9E42A /* DiaryViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = C796C772C8064A6996CF795B; };
+		A6EB53C925D6411B83CD7FE8 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 06C7A6D1788A4A238B95B381; };
+		CBB3ECD291DF463283979078 = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		D8CD964AD68343A7AB7E9B3F = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		7963E1AA63264677872F22C8 = {isa = XCBuildConfiguration; buildSettings = {ALWAYS_SEARCH_USER_PATHS = NO; CLANG_ENABLE_MODULES = YES; IPHONEOS_DEPLOYMENT_TARGET = 17.0; SDKROOT = iphoneos; SWIFT_VERSION = 5.0; DEBUG_INFORMATION_FORMAT = dwarf; ENABLE_STRICT_OBJC_MSGSEND = YES;}; name = Debug; };
+		CF15CF6F07DD447C8F9F358E = {isa = XCBuildConfiguration; buildSettings = {ALWAYS_SEARCH_USER_PATHS = NO; CLANG_ENABLE_MODULES = YES; IPHONEOS_DEPLOYMENT_TARGET = 17.0; SDKROOT = iphoneos; SWIFT_VERSION = 5.0; SWIFT_COMPILATION_MODE = wholemodule;}; name = Release; };
+		9604BAD24C8D428FB8F427D7 = {isa = XCBuildConfiguration; buildSettings = {CODE_SIGN_STYLE = Automatic; GENERATE_INFOPLIST_FILE = NO; INFOPLIST_FILE = NianRi/Info.plist; PRODUCT_BUNDLE_IDENTIFIER = com.nianri.fullsource; PRODUCT_NAME = "$(TARGET_NAME)"; TARGETED_DEVICE_FAMILY = "1,2"; SWIFT_VERSION = 5.0; IPHONEOS_DEPLOYMENT_TARGET = 17.0; CODE_SIGN_IDENTITY = "Apple Development";}; name = Debug; };
+		B5D3B5E1920C4D0C9A4EC5AB = {isa = XCBuildConfiguration; buildSettings = {CODE_SIGN_STYLE = Automatic; GENERATE_INFOPLIST_FILE = NO; INFOPLIST_FILE = NianRi/Info.plist; PRODUCT_BUNDLE_IDENTIFIER = com.nianri.fullsource; PRODUCT_NAME = "$(TARGET_NAME)"; TARGETED_DEVICE_FAMILY = "1,2"; SWIFT_VERSION = 5.0; IPHONEOS_DEPLOYMENT_TARGET = 17.0; CODE_SIGN_IDENTITY = "Apple Distribution";}; name = Release; };
+		A063638B0E684C4B8B26B914 = {isa = XCConfigurationList; buildConfigurations = (7963E1AA63264677872F22C8, CF15CF6F07DD447C8F9F358E); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		E4549BEE965D42A7AEAE2CC4 = {isa = XCConfigurationList; buildConfigurations = (9604BAD24C8D428FB8F427D7, B5D3B5E1920C4D0C9A4EC5AB); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+	};
+	rootObject = 9C0894ED016B4D398039B830;
+}
